@@ -1,0 +1,60 @@
+# NOVA GTM Agent System — Dependencies
+
+# AI Models
+anthropic>=0.42.0
+openai>=1.60.0
+langchain>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-openai>=0.3.0
+langgraph>=0.3.0
+
+# Data Infrastructure
+snowflake-connector-python>=3.12.0
+confluent-kafka>=2.6.0
+redis>=5.2.0
+pinecone-client>=5.0.0
+mem0ai>=0.1.0
+elasticsearch>=8.16.0
+
+# Customer Data
+hubspot-api-client>=9.0.0
+simple-salesforce>=1.12.0
+analytics-python>=2.3.0  # Segment
+
+# Paid Media
+facebook-business>=21.0.0  # Meta Marketing API
+google-ads>=25.0.0
+requests>=2.32.0  # TikTok, Northbeam, etc.
+
+# Email & Messaging
+klaviyo-api>=11.0.0
+twilio>=9.4.0
+
+# Payments & Legal
+stripe>=11.0.0
+
+# Content & Creative
+elevenlabs>=1.15.0
+
+# Orchestration
+temporalio>=1.8.0
+
+# Web & API
+fastapi>=0.115.0
+uvicorn>=0.32.0
+httpx>=0.28.0
+pydantic>=2.10.0
+
+# Observability
+wandb>=0.19.0
+PagerDuty>=1.0.0
+
+# ML
+boto3>=1.35.0  # AWS SageMaker
+databricks-sdk>=0.36.0
+
+# Utilities
+python-dotenv>=1.0.0
+structlog>=24.4.0
+croniter>=5.0.0
+jinja2>=3.1.0
